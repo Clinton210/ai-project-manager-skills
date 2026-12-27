@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src __HASH__; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f8f9f6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232d44db'/%3E%3Cpath d='M8 17l12-7 12 7-12 7zm0 8 12 7 12-7' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<title>Offline reviewer · AI Project Manager Skills</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<header class="wrap"><div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#2d44db"/><path d="M8 16l12-7 12 7-12 7zm0 8 12 7 12-7" fill="none" stroke="white" stroke-width="3"/></svg>AI Project Manager Skills</div>
+<div class="row"><button id="help" class="link">How it works</button><button id="reset" class="secondary" hidden>Clear &amp; restart</button></div></header>
+<main class="wrap">
+<section id="online" class="intro">
+  <h1>Use this tool offline.</h1>
+  <p>Save this HTML file and open the copy on your device to review a project. Transcript input is disabled on the web.</p>
+  <a href="AI-Project-Manager-Skills.html" class="primary" download>Save the offline tool</a>
+</section>
+<section id="start" hidden>
+  <div class="intro">
+    <div class="kicker">Offline reviewer</div><h1 tabindex="-1" id="start-title">Review a project.</h1>
+    <p>Find decisions worth repeating and practice one you’d change. Your chat stays in this browser tab.</p>
+  </div>
+  <div class="columns">
+    <div class="panel input">
+      <div class="row spaced"><h2>Project conversation</h2><button class="secondary" id="pick">Open file</button></div>
+      <input type="file" accept=".txt,.md,.json,.jsonl,.ndjson" id="file" hidden>
+      <div id="paste">
+        <label for="source">Paste a labeled chat or drop a text, JSON or JSONL file.</label>
+        <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="source-info" placeholder="User: Fix the export order. Keep the API unchanged.&#10;Assistant: I still get the same error.&#10;User: Pause. Show me where the row IDs first differ."></textarea>
+        <p id="source-info" class="muted">Include both speakers and the outcome if you have it. English rules work best with short, focused chats.</p>
+      </div>
+      <div id="choose" hidden>
+        <label for="conversation">Pick one conversation to review</label>
+        <select id="conversation"></select>
+        <p class="muted" id="chosen-info"></p>
+        <button id="cancel-import" class="link">Remove file</button>
+      </div>
+      <p id="error" role="alert"></p>
+      <div class="row"><button id="analyse" class="primary">Review conversation <span aria-hidden="true">→</span></button><button id="formats" class="link">File help</button></div>
+    </div>
+    <aside>
+      <div class="demo">
+        <div class="kicker">Fictional example</div>
+        <h2>The invoice export</h2>
+        <p>Two failed fixes, an offer to rebuild the toolbar and a decision about when to ship.</p>
+        <button class="primary" id="demo">Explore sample report <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="panel compact"><h2>What you’ll get</h2>
+        <ul><li>Six skills with traceable excerpts</li><li>A replay of possible decision points</li><li>An exercise and a next-project prompt</li></ul>
+        <p class="muted">Local rules can miss nuance. Check every finding against the conversation.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+<section id="report" hidden>
+  <div class="report-head">
+    <div><div class="kicker" id="coverage"></div><h1 tabindex="-1" id="report-title">Project review</h1></div>
+    <div class="row no-print"><button class="secondary" id="chat">View chat</button><button class="primary" id="export">Export report</button></div>
+  </div>
+  <div class="summary">
+    <div><h2 id="summary-title"></h2><p id="takeaway"></p></div>
+    <button class="primary" id="train">Practice this <span aria-hidden="true">→</span></button>
+  </div>
+  <p id="limitations" class="muted"></p>
+  <nav aria-label="Review sections"><button data-panel="profile" aria-pressed="true">Skill profile</button><button data-panel="replay" aria-pressed="false">Decision replay <span id="count"></span></button><button data-panel="practice" aria-pressed="false">Practice</button></nav>
+  <section id="profile"></section>
+  <section id="replay" hidden></section>
+  <section id="practice" hidden></section>
+</section>
+</main>
+<footer class="wrap">AI Project Manager Skills <span>·</span> Offline edition <span>·</span> No network requests or saved history by the tool</footer>
+<dialog id="modal" aria-labelledby="modal-title"><div class="row spaced"><h2 id="modal-title"></h2><button id="close" class="secondary" aria-label="Close dialog">Close</button></div><div id="content"></div></dialog>
+<div id="status" role="status"></div>
+<noscript>This local reviewer requires JavaScript. You can also use the Markdown prompts directly.</noscript>
+<script>/* SCRIPT */</script>
+</body>
+</html>

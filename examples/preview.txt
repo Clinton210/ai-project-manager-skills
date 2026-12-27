@@ -1,0 +1,8 @@
+User: Show the design team an offline preview of ten customer cards in fixture order. A local demo in Chrome is enough. Leave production alone.
+Assistant: The normal package install is blocked. I can render the fixture with a built-in table instead.
+Assistant: That worked. The ten cards appear in the right order. I could also add live sync.
+User: Leave sync out. What happens with an empty fixture?
+Assistant: The page is blank. A short empty-state message would help the demo. Should I add it?
+User: Yes. Use “No cards yet” and show me both states before we finish.
+Assistant: Empty shows “No cards yet”. Ten rows still match the fixture. I haven't tested this outside Chrome.
+User: That covers the meeting. I'll demo locally. No release.

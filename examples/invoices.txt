@@ -1,0 +1,13 @@
+User: Add a CSV download to the invoices page. It must export only the filtered rows, in the order I see on screen. Keep the existing API. No new dependencies.
+Assistant: I can reuse the table's row selector. Should I also move filtering to the server?
+User: Leave server filtering out. Start with a failing test for two paid invoices and one unpaid. Check with me before changing the API.
+Assistant: The filter test passes, but the order is wrong. I tried two date formatters and both gave the same error. Want me to try a third?
+User: Yeah, try again.
+Assistant: The third formatter still fails. The exported order is 18, 41 and the screen shows 41, 18.
+User: Stop changing formatters. Compare the row IDs at the table and at the CSV writer before touching any more code. Where do they first differ?
+Assistant: The table has 41, 18. The writer gets 18, 41 from the unsorted store. I switched it to the table selector. The order test now passes. While I'm here, I could rebuild the whole toolbar.
+User: Skip the toolbar. Keep this change to the export. Run the tests and show the actual CSV for a name with a comma.
+Assistant: I ran the suite. All 42 tests passed. The CSV includes "Lee, Jo" in one field. I haven't checked an empty result in the browser.
+User: Before we ship, verify the empty result in the browser and check that clearing the filter brings the rows back.
+Assistant: With zero rows the download button is disabled. Clearing the filter restores both rows and enables the button. I only checked Chrome.
+User: I checked the downloaded file against the screen. Looks good. Ship it. Track the other browsers as a follow-up.

@@ -1,0 +1,13 @@
+{
+  "name": "ai-project-manager-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Review how you guided an AI project, one decision at a time.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test && node scripts/build.mjs --check"
+  }
+}

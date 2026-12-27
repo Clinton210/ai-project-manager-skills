@@ -1,0 +1,21 @@
+# Local working material. Keep raw histories outside this project.
+private/
+.local/
+artifacts/
+*.jsonl
+*.ndjson
+*.log
+*.zip
+!docs/ai-project-manager-skills.zip
+*.pdf
+*.local.*
+*.env
+.env.*
+conversations*.json
+chat.html
+ai-project-manager-skills-*.md
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

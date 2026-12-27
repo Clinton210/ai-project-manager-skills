@@ -1,0 +1,5 @@
+User: Fix the search field losing focus after a refresh. Keep the query intact.
+Assistant: I reproduced it. My first patch still fails. I'll compare the component keys before and after refresh.
+Assistant: Found the cause. The parent gives the field a new key on every refresh. I used the stable ID and the regression test now passes.
+User: That covers the bug. Please show the test result for a blank query as well.
+Assistant: Both cases passed with the cursor still in the field.

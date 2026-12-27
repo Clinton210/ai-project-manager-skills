@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Project Manager Skills"
+  short_description: "Review how you managed an AI coding project"
+  default_prompt: "Use $ai-project-manager-skills to review how I guided this completed project and show where a different decision might have helped."

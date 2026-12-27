@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src __HASH__; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Review how you managed an AI coding project. Free prompts, an agent skill and an offline tool for feedback grounded in your own conversations.">
+<meta name="theme-color" content="#f8f8f3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232d44db'/%3E%3Cpath d='M8 17l12-7 12 7-12 7zm0 8 12 7 12-7' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<title>AI Project Manager Skills · Review your AI projects</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="mark" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#2d44db" stroke="none"/><path d="M8 16l12-7 12 7-12 7zm0 8 12 7 12-7" fill="none" stroke="white" stroke-width="3"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="browser" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20m-17-2.5h.5m2.5 0h.5M9 14l2 2 4-4"/></symbol>
+<symbol id="terminal" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m6 9 3 3-3 3m6 0h5"/></symbol>
+</defs></svg>
+<header class="wrap">
+  <a class="brand" href="./"><svg aria-hidden="true"><use href="#mark"/></svg>AI Project Manager Skills</a>
+  <nav><a href="#prompts">Prompts</a><a href="#downloads">Downloads</a><a class="git" href="https://github.com/Clinton210/ai-project-manager-skills">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a></nav>
+</header>
+<main>
+  <section class="hero wrap">
+    <div class="intro">
+      <p class="kicker"><span></span> A free toolkit for AI coding projects</p>
+      <h1>How well did you <em>manage your AI?</em></h1>
+      <p class="lead">Turn a finished project into feedback on your decisions. See what worked, where you could have stepped in and what to say next time.</p>
+      <div class="actions">
+        <button class="primary" data-copy="review"><svg aria-hidden="true"><use href="#copy"/></svg>Copy review prompt</button>
+        <button class="text" data-read="review">Read it first <svg aria-hidden="true"><use href="#right"/></svg></button>
+      </div>
+      <p class="hint">Paste it into the AI chat where you did the work.</p>
+    </div>
+    <div class="stage" aria-label="Fictional review examples">
+      <article class="sheet">
+        <div class="paper-head"><span class="mono">Sample review</span><span id="category">Steering</span></div>
+        <div id="example" aria-live="polite">
+          <h2 id="example-title">One retry too many?</h2>
+          <div class="dialogue"><b>AI</b><p id="ai">“I tried two date formatters and both gave the same error.”</p></div>
+          <div class="dialogue"><b>You</b><p id="you">“Yeah, try again.”</p></div>
+          <aside><strong id="lesson">Try this instead</strong><p id="lesson-text">“Pause the formatter changes. Are the row IDs already out of order before formatting?”</p></aside>
+        </div>
+        <div class="paper-foot"><a href="https://github.com/Clinton210/ai-project-manager-skills/blob/main/examples/coach-report.md">Full example <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <div class="pager"><button class="prev" aria-label="Previous example"><svg aria-hidden="true"><use href="#right"/></svg></button><span class="mono" id="page">1 / 3</span><button class="next" aria-label="Next example"><svg aria-hidden="true"><use href="#right"/></svg></button></div></div>
+      </article>
+    </div>
+  </section>
+  <section class="band"><div class="wrap"><h2>Six skills in every review</h2>
+    <ul><li>Defining success</li><li>Scope &amp; trade-offs</li><li>Delegation</li><li>Steering</li><li>Verification</li><li>Closure</li></ul>
+  </div></section>
+  <section id="prompts" class="wrap section">
+    <p class="mono marker">01 / Prompt library</p>
+    <h2>Start with one conversation.</h2>
+    <p class="sub">Use the same assistant you already work with. It can review only what it can see.</p>
+    <div class="rows">
+      <article><div><h3>Review a finished project</h3><p>Get a six-skill profile, quoted decisions and one habit to practice.</p></div>
+        <div class="actions"><button class="text" data-read="review">Read prompt</button><button class="small" data-copy="review"><svg aria-hidden="true"><use href="#copy"/></svg>Copy</button></div></article>
+      <article><div><h3>Rehearse a decision</h3><p>Replay a real moment from your project and try a new reply before seeing the original.</p></div>
+        <div class="actions"><button class="text" data-read="rehearse">Read prompt</button><button class="small" data-copy="rehearse"><svg aria-hidden="true"><use href="#copy"/></svg>Copy</button></div></article>
+      <article><div><h3>Compare past projects</h3><p>Use two or more reviews to distinguish recurring habits from one-off decisions.</p></div>
+        <div class="actions"><button class="text" data-read="compare">Read prompt</button><button class="small" data-copy="compare"><svg aria-hidden="true"><use href="#copy"/></svg>Copy</button></div></article>
+      <article><div><h3>Kick off the next project</h3><p>Fill in the goal, constraints and conditions for stopping before the agent starts.</p></div>
+        <div class="actions"><button class="text" data-read="kickoff">Read prompt</button><button class="small" data-copy="kickoff"><svg aria-hidden="true"><use href="#copy"/></svg>Copy</button></div></article>
+    </div>
+  </section>
+  <section id="downloads" class="wrap section">
+    <p class="mono marker">02 / Downloads</p><h2>Prefer a tool you can keep?</h2>
+    <div class="tools">
+      <article><svg aria-hidden="true"><use href="#browser"/></svg><h3>Offline reviewer</h3>
+      <p>Open the downloaded HTML file in your browser. Try a fictional project or read one local transcript. English pattern matching, six practice exercises and a printable report. No AI connection.</p>
+      <a class="small" href="AI-Project-Manager-Skills.html" download><svg aria-hidden="true"><use href="#down"/></svg>Download HTML</a></article>
+      <article><svg aria-hidden="true"><use href="#terminal"/></svg><h3>Reusable agent skill</h3>
+      <p>For assistants that support SKILL.md. Extract the folder into your assistant’s skills directory, then ask for a project retrospective. Includes instructions only.</p>
+      <a class="small" href="ai-project-manager-skills.zip" download><svg aria-hidden="true"><use href="#down"/></svg>Download skill ZIP</a></article>
+    </div>
+    <p class="privacy"><strong>Your conversation stays off this site.</strong> There’s no upload box, sign-in or AI service here. If you choose to use a prompt with an assistant, its usual data policies apply. Check any quotes before sharing a report.</p>
+  </section>
+</main>
+<footer class="wrap"><span>AI Project Manager Skills</span><a href="https://github.com/Clinton210/ai-project-manager-skills">Source &amp; instructions ↗</a><a href="https://github.com/Clinton210/ai-project-manager-skills/blob/main/LICENSE">MIT license ↗</a></footer>
+<dialog id="reader" aria-label="Read prompt">
+  <div class="bar"><strong>Prompt preview</strong><button id="close" aria-label="Close preview">×</button></div>
+  <pre id="prompt-body" tabindex="0"></pre>
+  <div class="bar"><button class="small" id="save"><svg aria-hidden="true"><use href="#down"/></svg>Save .md</button><button class="primary" id="copy-open"><svg aria-hidden="true"><use href="#copy"/></svg>Copy prompt</button></div>
+</dialog>
+<div role="status" id="status"></div>
+<noscript>Read the prompts in the GitHub repository linked above. Copy and preview buttons require JavaScript.</noscript>
+<script>/* SCRIPT */</script>
+</body>
+</html>
