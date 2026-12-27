@@ -71,7 +71,8 @@ h3{font-size:21px;letter-spacing:-.5px;line-height:1.3}
 .tools h3{margin:16px 0 5px}
 .tools p{margin-bottom:25px;max-width:445px;line-height:1.55}
 .tools article>svg{color:var(--blue);width:30px;height:30px}
-.tools a{margin-top:auto}
+.tools .small{margin-top:auto}
+.tools .guide{color:var(--blue);font-weight:550}
 .privacy{color:#474e67;max-width:850px}
 footer{gap:24px;font-size:14px;color:#555d75;border-top:1px solid var(--line);padding:26px 0 40px;margin-top:64px;flex-wrap:wrap}
 footer span{margin-right:auto;font-weight:650}

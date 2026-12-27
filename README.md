@@ -74,9 +74,16 @@ User: Show me the empty case before we ship.
 
 ### Agent skill
 
-Download and extract the [skill ZIP](https://clinton210.github.io/ai-project-manager-skills/ai-project-manager-skills.zip). Place the entire `ai-project-manager-skills` folder in the skills directory your assistant uses. The folder directly contains `SKILL.md`. For a checkout, the same folder is in [skills](skills/). It contains instructions and display metadata, with no executable tools. Reload skills if your client requires it.
+Download and extract the [skill ZIP](https://clinton210.github.io/ai-project-manager-skills/ai-project-manager-skills.zip) or copy the folder from [skills](skills/). Choose a location below. Place the entire `ai-project-manager-skills` folder there. It contains instructions and display metadata, with no executable tools.
 
-In a client that supports dollar-prefixed skills, try this in a finished project chat.
+| Local assistant | Inside one project | Across your local projects | Invoke |
+| --- | --- | --- | --- |
+| [Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) | `.agents/skills/` | `~/.agents/skills/` | `$ai-project-manager-skills` |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` | `~/.claude/skills/` | `/ai-project-manager-skills` |
+
+`~` means your home folder. If you choose the project option for Codex, the file should end up at `.agents/skills/ai-project-manager-skills/SKILL.md`. Avoid nesting the folder twice when unzipping. If the skill doesn’t appear, restart the assistant. For Codex you can also ask `$skill-installer` to install the skill from [this folder](https://github.com/Clinton210/ai-project-manager-skills/tree/main/skills/ai-project-manager-skills).
+
+Try this in a completed project chat in Codex.
 
 ```text
 Use $ai-project-manager-skills to review how I managed this project. Find one decision I should repeat and one I could improve. Quote the messages and show what happened next.
